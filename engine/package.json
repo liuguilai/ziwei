@@ -1,0 +1,19 @@
+{
+  "name": "xingxu-chart-engine",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Frozen ziwei-doushu chart algorithm bundled for browser preview and goja. Not a production server.",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/entry.ts --bundle --format=iife --global-name=XingxuEngine --target=es2017 --outfile=dist/chart-engine.js --legal-comments=none",
+    "goldens": "node scripts/make-goldens.mjs"
+  },
+  "dependencies": {
+    "iztro": "2.5.8",
+    "lunar-javascript": "1.7.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "typescript": "5.9.3"
+  }
+}

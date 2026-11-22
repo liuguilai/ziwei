@@ -1,0 +1,246 @@
+[
+  {
+    "id": "taipei-afternoon",
+    "input": {
+      "id": "taipei-afternoon",
+      "year": 1990,
+      "month": 5,
+      "day": 9,
+      "clockHour": 10,
+      "clockMinute": 30,
+      "longitude": 121.5654,
+      "utcOffsetMinutes": 480,
+      "lateZishi": "next-day"
+    },
+    "solar": {
+      "dateValid": true,
+      "corrected": true,
+      "longitudeCorrectionMinutes": 6.261599999999987,
+      "equationOfTimeMinutes": 3.7675230062787355,
+      "totalCorrectionMinutes": 10.029123006278724,
+      "rawMinutes": 640.0291230062787,
+      "normalizedMinutes": 640.0333333333333,
+      "dayOffset": 0,
+      "hour": 10,
+      "minute": 40,
+      "second": 2,
+      "branch": 5
+    },
+    "ziweiDayOffset": 0,
+    "chartDate": {
+      "year": 1990,
+      "month": 5,
+      "day": 9
+    },
+    "chinaDST": true
+  },
+  {
+    "id": "late-zi-next-day",
+    "input": {
+      "id": "late-zi-next-day",
+      "year": 1990,
+      "month": 1,
+      "day": 1,
+      "clockHour": 23,
+      "clockMinute": 30,
+      "longitude": 121.5654,
+      "utcOffsetMinutes": 480,
+      "lateZishi": "next-day"
+    },
+    "solar": {
+      "dateValid": true,
+      "corrected": true,
+      "longitudeCorrectionMinutes": 6.261599999999987,
+      "equationOfTimeMinutes": -3.1187986445639164,
+      "totalCorrectionMinutes": 3.1428013554360708,
+      "rawMinutes": 1413.1428013554362,
+      "normalizedMinutes": 1413.15,
+      "dayOffset": 0,
+      "hour": 23,
+      "minute": 33,
+      "second": 9,
+      "branch": 0
+    },
+    "ziweiDayOffset": 1,
+    "chartDate": {
+      "year": 1990,
+      "month": 1,
+      "day": 2
+    },
+    "chinaDST": false
+  },
+  {
+    "id": "late-zi-keep-day",
+    "input": {
+      "id": "late-zi-keep-day",
+      "year": 1990,
+      "month": 1,
+      "day": 1,
+      "clockHour": 23,
+      "clockMinute": 30,
+      "longitude": 121.5654,
+      "utcOffsetMinutes": 480,
+      "lateZishi": "current-day"
+    },
+    "solar": {
+      "dateValid": true,
+      "corrected": true,
+      "longitudeCorrectionMinutes": 6.261599999999987,
+      "equationOfTimeMinutes": -3.1187986445639164,
+      "totalCorrectionMinutes": 3.1428013554360708,
+      "rawMinutes": 1413.1428013554362,
+      "normalizedMinutes": 1413.15,
+      "dayOffset": 0,
+      "hour": 23,
+      "minute": 33,
+      "second": 9,
+      "branch": 0
+    },
+    "ziweiDayOffset": 0,
+    "chartDate": {
+      "year": 1990,
+      "month": 1,
+      "day": 1
+    },
+    "chinaDST": false
+  },
+  {
+    "id": "west-longitude-crosses-branch",
+    "input": {
+      "id": "west-longitude-crosses-branch",
+      "year": 2001,
+      "month": 6,
+      "day": 15,
+      "clockHour": 1,
+      "clockMinute": 5,
+      "longitude": 100,
+      "utcOffsetMinutes": 480,
+      "lateZishi": "next-day"
+    },
+    "solar": {
+      "dateValid": true,
+      "corrected": true,
+      "longitudeCorrectionMinutes": -80,
+      "equationOfTimeMinutes": 0.06903890238444174,
+      "totalCorrectionMinutes": -79.93096109761557,
+      "rawMinutes": -14.930961097615565,
+      "normalizedMinutes": 1425.0666666666666,
+      "dayOffset": -1,
+      "hour": 23,
+      "minute": 45,
+      "second": 4,
+      "branch": 0
+    },
+    "ziweiDayOffset": 0,
+    "chartDate": {
+      "year": 2001,
+      "month": 6,
+      "day": 15
+    },
+    "chinaDST": false
+  },
+  {
+    "id": "east-longitude-into-zi",
+    "input": {
+      "id": "east-longitude-into-zi",
+      "year": 2001,
+      "month": 6,
+      "day": 15,
+      "clockHour": 22,
+      "clockMinute": 50,
+      "longitude": 139.7,
+      "utcOffsetMinutes": 540,
+      "lateZishi": "next-day"
+    },
+    "solar": {
+      "dateValid": true,
+      "corrected": true,
+      "longitudeCorrectionMinutes": 18.799999999999955,
+      "equationOfTimeMinutes": -0.12329495002988078,
+      "totalCorrectionMinutes": 18.676705049970074,
+      "rawMinutes": 1388.67670504997,
+      "normalizedMinutes": 1388.6833333333334,
+      "dayOffset": 0,
+      "hour": 23,
+      "minute": 8,
+      "second": 41,
+      "branch": 0
+    },
+    "ziweiDayOffset": 1,
+    "chartDate": {
+      "year": 2001,
+      "month": 6,
+      "day": 16
+    },
+    "chinaDST": false
+  },
+  {
+    "id": "no-longitude",
+    "input": {
+      "id": "no-longitude",
+      "year": 1988,
+      "month": 4,
+      "day": 12,
+      "clockHour": 12,
+      "clockMinute": 0,
+      "utcOffsetMinutes": 480,
+      "lateZishi": "next-day"
+    },
+    "solar": {
+      "dateValid": true,
+      "corrected": false,
+      "longitudeCorrectionMinutes": 0,
+      "equationOfTimeMinutes": 0,
+      "totalCorrectionMinutes": 0,
+      "rawMinutes": 720,
+      "normalizedMinutes": 720,
+      "dayOffset": 0,
+      "hour": 12,
+      "minute": 0,
+      "second": 0,
+      "branch": 6
+    },
+    "ziweiDayOffset": 0,
+    "chartDate": {
+      "year": 1988,
+      "month": 4,
+      "day": 12
+    },
+    "chinaDST": true
+  },
+  {
+    "id": "invalid-date",
+    "input": {
+      "id": "invalid-date",
+      "year": 2023,
+      "month": 2,
+      "day": 29,
+      "clockHour": 12,
+      "clockMinute": 0,
+      "longitude": 120,
+      "utcOffsetMinutes": 480,
+      "lateZishi": "next-day"
+    },
+    "solar": {
+      "dateValid": false,
+      "corrected": true,
+      "longitudeCorrectionMinutes": 0,
+      "equationOfTimeMinutes": 0,
+      "totalCorrectionMinutes": 0,
+      "rawMinutes": 720,
+      "normalizedMinutes": 720,
+      "dayOffset": 0,
+      "hour": 12,
+      "minute": 0,
+      "second": 0,
+      "branch": 6
+    },
+    "ziweiDayOffset": 0,
+    "chartDate": {
+      "year": 2023,
+      "month": 2,
+      "day": 29
+    },
+    "chinaDST": false
+  }
+]

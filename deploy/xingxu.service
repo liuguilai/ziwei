@@ -1,0 +1,17 @@
+# 示意单元，不是已经部署的文件。只拉起一个业务进程。
+[Unit]
+Description=Xingxu Ziwei AI
+After=network.target
+
+[Service]
+Type=simple
+User=xingxu
+WorkingDirectory=/var/lib/xingxu
+EnvironmentFile=/etc/xingxu/xingxu.env
+ExecStart=/usr/local/bin/xingxu
+Restart=on-failure
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
